@@ -1,1 +1,1 @@
-![](https://imgur.com/a/A4ck3bB)
+  ![](/Users/bogdan/Downloads/main.jpg)
