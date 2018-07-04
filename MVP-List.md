@@ -4,18 +4,10 @@
 ### 2. A production README
 ### 3. Hosting on Heroku
 ### 4. Business Page
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Search / filters
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 ### 6. Reviews / ratings
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
 ### 7. Map
+### All features include
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
