@@ -1,0 +1,89 @@
+{     
+  entities: {  
+       users: {  
+         1: {
+           id: 1,
+           username: 'Jermaine Pickford',
+           first_name: 'Jermaine',
+           last_name: 'Pickford',
+           email: 'pickford87@gmail.com',
+           zipcode: 11001,
+           birthday: '12/12/1987,
+           profile_picture_url: 'http://mypic.com'
+         },
+         2: {
+           id: 2,
+           username: 'Joe Hart',
+           first_name: 'joe',
+           last_name: 'hart',
+           email: 'gunner4ever@yahoo.com',
+           zipcode: 90112,
+           birthday: '06/05/1993,
+           profile_picture_url: 'http://mypic.com'
+         },
+         3: {
+           id: 3,
+           username: 'David James',
+           first_name: 'David',
+           last_name: 'James',
+           email: 'james007@gmail.com',
+           zipcode: 12001,
+           birthday: '11/11/1977,
+           profile_picture_url: 'http://mypic.com'
+         }
+       }
+       business_type: {
+         1: {
+           id: 1,
+           name: 'Olive Garden',
+           address: '42 West Point Rd',
+           hours: 'Sunday-Friday 9:00am - 11:00pm Saturday 9:00am - 1:00am',
+           phone: '(212) 122-6767',
+           website: 'www.oliveg.com'
+         },
+         2: {
+           id: 2,
+           name: 'Chick-a-file',
+           address: '345 Madison Ave',
+           hours: 'Monday-Sunday 9:00am - 10:00pm',
+           phone: '(212) 333-6454',
+           website: 'www.bestchicken.com'
+         },
+         1: {
+           id: 1,
+           name: 'Giacomos',
+           address: '53 Rockefeller Plaza',
+           hours: 'Monday-Saturday 9:00am - 9:00pm Sunday - closed',
+           phone: '(212) 010-1885',
+           website: 'www.giacomos.com'
+         },
+       }
+       reviews {
+         1: {
+          id: 1,
+          title: 'best dinner ever'
+          body: 'Great service and good food. Best pasta i ever had!',
+          rating: 5,
+         },
+         2: {
+          id: 2,
+          title: 'worst dinner ever'
+          body: 'We waited 2 hours to get seated. Food came cold, worst experience ever!',
+          rating: 1,
+         },
+         3: {
+          id: 3,
+          title: 'best brunch ever'
+          body: 'Great atmosphere. Big menu and lots of drink specials. Best place to go on a Sunday!',
+          rating: 5,
+         }
+       }
+   }
+   ui: {
+     errors: {
+       login: ['The email address or password you entered is incorrect'],
+       rating: ['Rate this business to submit a review'],
+       review_body: ['Explain your rating to others']
+     }
+   }    
+ }  
