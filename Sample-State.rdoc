@@ -35,6 +35,20 @@
        business_type: {
          1: {
            id: 1,
+           name: 'restaurants'
+         },
+         2: {
+           id: 2,
+           name: 'theaters'
+         },
+         3: {
+           id: 3,
+           name: 'pharmacies'
+         }
+       }
+       business: {
+         1: {
+           id: 1,
            name: 'Olive Garden',
            address: '42 West Point Rd',
            hours: 'Sunday-Friday 9:00am - 11:00pm Saturday 9:00am - 1:00am',
