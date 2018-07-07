@@ -10,7 +10,6 @@
 |birthday   |  date  | |
 |password digest |  string  |not null|
 |session token |  string  |not null, unique|
-|profile picture url   |  string  |  |
 |created at |  datetime  |not null|
 |updated at |  datetime  |not null|
 ### associations
@@ -33,7 +32,6 @@
 |hours |  string  |not null|
 |phone   |  string  |  not null|
 |website   |  string  |not null|
-|images   |  string  | |
 |latitude   |  float  | |
 |longitude   |  float  | |
 |business type id |  integer  |not null, indexed|
@@ -51,7 +49,6 @@
 |rating |  integer  |not null, (1..5)|
 |user id |  integer  |not null, indexed|
 |business id |  integer  |not null, indexed|
-|image   |  string  | |
 |created at |  datetime  |not null|
 |updated at |  datetime  |not null|
 ### associations
