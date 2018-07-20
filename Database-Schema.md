@@ -2,10 +2,9 @@
 |column name|data type|   details    | 
 |  :-------:  |    :---:|    :----:     |
 |id         |  integer  |not null |
-|username   |  string  |not null, unique |
+|email   |  string  |not null, unique |
 |first name   |  string  |not null |
 |last name   |  string  |not null|
-|email   |  string  |not null, unique |
 |zip code   |  integer  | |
 |birthday   |  date  | |
 |password digest |  string  |not null|
@@ -44,7 +43,6 @@
 |column name|data type|   details    | 
 |  :-------:  |    :---:|    :----:     |
 |id         |  integer  |not null |
-|title         |  string  |not null|
 |body |  text  |not null|
 |rating |  integer  |not null, (1..5)|
 |user id |  integer  |not null, indexed|
