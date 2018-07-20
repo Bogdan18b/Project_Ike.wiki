@@ -2,9 +2,9 @@
 * / - homepage, search, show businesses
 * /login
 * /signup
-* /biz/:businessId - show business
-* /biz/:businessId/addReview
-* /addReview/:id/edit
+* /businesses
+* /businesses/:id/reviews/new
+* /businesses/search?query=type
 ## API Endpoints
 ### users
 * POST /api/users - sign up
@@ -16,7 +16,5 @@
 * GET /api/businesses/:id - show a business
 ### reviews
 * GET /api/reviews - returns relevant reviews 
-* GET /api/reviews/:id - returns a review
 * POST /api/reviews - creates a review
-* PATCH /api/reviews/:id - edit a review
-* DELETE /api/reviews/:id - remove a review
+
