@@ -9,7 +9,7 @@
 ![home page](https://raw.githubusercontent.com/Bogdan18b/Project_Zebra/master/pics/homepage.png)
 ***
 ### LoginPage
-![login](https://raw.githubusercontent.com/Bogdan18b/Project_Zebra/master/pics/login.png)
+![login](https://raw.githubusercontent.com/Bogdan18b/Project_Zebra/master/pics/loginwiki.png)
 ***
 ### BusinessPage
 ![business](https://raw.githubusercontent.com/Bogdan18b/Project_Zebra/master/pics/businesspage.png)
